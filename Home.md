@@ -1,1 +1,1 @@
-hello
+[Prediction Model](https://github.com/AkhileshThite/Simple-Linear-Regression/blob/master/Prediction_Model.ipynb)hello
